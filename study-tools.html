@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أدوات الدراسة | منبت</title>
+<meta name="description" content="اختبارات وبطاقات مراجعة">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('agri_theme');if(t?t==='"dark"':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>if(window.tailwind)tailwind.config={darkMode:'class'}</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="study-tools">
+<div id="navbar"></div>
+<main id="main">
+<div class="page-head"><div class="wrap"><nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a><span aria-hidden="true">/</span><span aria-current="page">أدوات الدراسة</span></nav><h1 class="mt-3">أدوات الدراسة</h1><p class="muted mt-1">اختبر معلوماتك وراجع ودوّن وتابع تقدمك. تُحفظ بياناتك في هذا المتصفح فقط.</p></div></div><section class="section !pt-8"><div class="wrap !max-w-3xl">
+<div role="tablist" class="flex flex-wrap gap-2 mb-6" aria-label="أدوات الدراسة"><button type="button" role="tab" class="chip" id="tab-quiz" aria-controls="p-quiz" aria-selected="true">اختبار</button><button type="button" role="tab" class="chip" id="tab-cards" aria-controls="p-cards" aria-selected="false">بطاقات المراجعة</button><button type="button" role="tab" class="chip" id="tab-notes" aria-controls="p-notes" aria-selected="false">ملاحظاتي</button><button type="button" role="tab" class="chip" id="tab-progress" aria-controls="p-progress" aria-selected="false">تقدمي</button></div>
+<div role="tabpanel" id="p-quiz" aria-labelledby="tab-quiz"><div class="card"><div class="body" id="quiz"></div></div></div>
+<div role="tabpanel" id="p-cards" aria-labelledby="tab-cards" hidden><div id="flash"></div></div>
+<div role="tabpanel" id="p-notes" aria-labelledby="tab-notes" hidden><form id="note-form" class="card"><div class="body"><label for="note">ملاحظة جديدة</label><textarea id="note" class="input" rows="4" maxlength="600" placeholder="مثال: الصدأ الأصفر تنتظم بثراته في خطوط"></textarea><p class="err" id="note-err"></p><button class="btn self-start">حفظ الملاحظة</button></div></form><ul id="notes" class="grid gap-3 mt-4"></ul></div>
+<div role="tabpanel" id="p-progress" aria-labelledby="tab-progress" hidden><div class="card"><div class="body" id="progress"></div></div></div>
+</div></section>
+</main>
+<div id="footer"></div>
+<noscript><p style="padding:20px;text-align:center">يتطلب هذا الموقع تفعيل JavaScript.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/components.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>

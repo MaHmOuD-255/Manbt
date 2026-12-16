@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إنشاء حساب | منبت</title>
+<meta name="description" content="إنشاء حساب">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('agri_theme');if(t?t==='"dark"':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>if(window.tailwind)tailwind.config={darkMode:'class'}</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="register">
+<div id="navbar"></div>
+<main id="main">
+<section class="section"><div class="wrap grid lg:grid-cols-2 gap-8 items-center">
+<div class="hidden lg:block"><img class="rounded-3xl w-full" src="assets/images/c-cotton.svg" alt=""><h2 class="mt-5">انضم إلى مجتمع المتعلمين</h2></div>
+<form class="card w-full max-w-md mx-auto" data-form="register" novalidate><div class="body !p-7"><h1 class="!text-3xl">إنشاء حساب</h1><p class="notice">واجهة توضيحية فقط. لا يوجد تسجيل دخول حقيقي، فلا تُدخل كلمة مرور تستخدمها في مكان آخر.</p><div><label for="name" class="font-bold">الاسم الكامل</label><input id="name" name="name" type="text" class="input" required minlength="3" autocomplete="name" aria-describedby="name-e"><p class="err" id="name-e"></p></div><div><label for="email" class="font-bold">البريد الإلكتروني</label><input id="email" name="email" type="email" class="input" required dir="ltr" autocomplete="email" aria-describedby="email-e"><p class="err" id="email-e"></p></div><div><label for="role" class="font-bold">أنت</label><select id="role" name="role" class="input" required aria-describedby="role-e"><option value="">اختر صفتك</option><option>طالب</option><option>باحث</option><option>عضو هيئة تدريس</option><option>متخصص زراعي</option></select><p class="err" id="role-e"></p></div><div><label for="password" class="font-bold">كلمة المرور (8 أحرف على الأقل)</label><div class="flex gap-2"><input id="password" name="password" type="password" class="input" required minlength="8" dir="ltr" autocomplete="new-password" aria-describedby="password-e"><button type="button" class="icon-btn" data-eye="password" aria-label="إظهار كلمة المرور" aria-pressed="false"><i class="fa-solid fa-eye"></i></button></div><p class="err" id="password-e"></p></div><div><label for="confirm" class="font-bold">تأكيد كلمة المرور</label><div class="flex gap-2"><input id="confirm" name="confirm" type="password" class="input" required minlength="8" dir="ltr" autocomplete="new-password" aria-describedby="confirm-e"><button type="button" class="icon-btn" data-eye="confirm" aria-label="إظهار كلمة المرور" aria-pressed="false"><i class="fa-solid fa-eye"></i></button></div><p class="err" id="confirm-e"></p></div><div><label class="flex gap-2 items-center"><input type="checkbox" id="agree" name="agree" required aria-describedby="agree-e"> أفهم أن هذا نموذج تجريبي</label><p class="err" id="agree-e"></p></div><button class="btn">إنشاء حساب تجريبي</button><div data-success hidden class="notice" role="status">البيانات صحيحة. لم يُنشأ حساب فعلي ولم تُحفظ بياناتك. <a class="link" href="library.html">تصفح المكتبة</a></div><p>لديك حساب؟ <a class="link" href="login.html">سجّل الدخول</a></p></div></form></div></section>
+</main>
+<div id="footer"></div>
+<noscript><p style="padding:20px;text-align:center">يتطلب هذا الموقع تفعيل JavaScript.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/components.js"></script>
+<script src="js/interactions.js"></script>
+</body>
+</html>

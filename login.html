@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تسجيل الدخول | منبت</title>
+<meta name="description" content="تسجيل الدخول">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('agri_theme');if(t?t==='"dark"':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>if(window.tailwind)tailwind.config={darkMode:'class'}</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="login">
+<div id="navbar"></div>
+<main id="main">
+<section class="section"><div class="wrap grid lg:grid-cols-2 gap-8 items-center">
+<div class="hidden lg:block"><img class="rounded-3xl w-full" src="assets/images/c-wheat.svg" alt=""><h2 class="mt-5">تابع دراستك من حيث توقفت</h2></div>
+<form class="card w-full max-w-md mx-auto" data-form="login" novalidate><div class="body !p-7"><h1 class="!text-3xl">تسجيل الدخول</h1><p class="notice">واجهة توضيحية فقط. لا يوجد تسجيل دخول حقيقي، فلا تُدخل كلمة مرور تستخدمها في مكان آخر.</p><div><label for="email" class="font-bold">البريد الإلكتروني</label><input id="email" name="email" type="email" class="input" required dir="ltr" autocomplete="email" aria-describedby="email-e"><p class="err" id="email-e"></p></div><div><label for="password" class="font-bold">كلمة المرور</label><div class="flex gap-2"><input id="password" name="password" type="password" class="input" required minlength="8" dir="ltr" autocomplete="off" aria-describedby="password-e"><button type="button" class="icon-btn" data-eye="password" aria-label="إظهار كلمة المرور" aria-pressed="false"><i class="fa-solid fa-eye"></i></button></div><p class="err" id="password-e"></p></div><button type="button" class="link self-start" id="forgot">نسيت كلمة المرور؟</button><button class="btn">دخول تجريبي</button><div data-success hidden class="notice" role="status">البيانات مكتملة. لم يتم تسجيل دخول فعلي. <a class="link" href="study-tools.html">انتقل إلى أدوات الدراسة</a></div><p>ليس لديك حساب؟ <a class="link" href="register.html">أنشئ حساباً</a></p></div></form></div></section>
+</main>
+<div id="footer"></div>
+<noscript><p style="padding:20px;text-align:center">يتطلب هذا الموقع تفعيل JavaScript.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/components.js"></script>
+<script src="js/interactions.js"></script>
+</body>
+</html>

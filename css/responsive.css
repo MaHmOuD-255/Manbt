@@ -1,0 +1,11 @@
+@media (max-width:1023px){.stage{height:520px}}
+@media (max-width:640px){
+ .section{padding-block:42px}
+ .stage{height:68vh;min-height:420px}
+ .logo{font-size:1.15rem}
+ html .label3d{font-size:.8rem;padding:0 .55rem}
+ .hero-actions .btn{width:100%}
+ #toasts{right:18px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media print{.nav,.footer,#toasts{display:none}}

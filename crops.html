@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موسوعة المحاصيل | منبت</title>
+<meta name="description" content="دليل المحاصيل">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('agri_theme');if(t?t==='"dark"':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>if(window.tailwind)tailwind.config={darkMode:'class'}</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="crops">
+<div id="navbar"></div>
+<main id="main">
+<div class="page-head"><div class="wrap"><nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a><span aria-hidden="true">/</span><a href="encyclopedia.html">الموسوعة</a><span aria-hidden="true">/</span><span aria-current="page">موسوعة المحاصيل</span></nav><h1 class="mt-3">موسوعة المحاصيل</h1><p class="muted mt-1">الأسماء العلمية وظروف النمو واحتياجات التربة والمياه.</p></div></div><section class="section !pt-8"><div class="wrap"><div class="grid gap-4 mb-4"><div class="searchbox w-full md:max-w-md"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input type="search" id="q" class="input" placeholder="ابحث عن محصول" aria-label="ابحث عن محصول"></div><div id="f-cat" class="flex flex-wrap gap-2" role="group" aria-label="فئات المحاصيل"></div></div><p class="notice mb-4">القيم المعروضة تقريبية لأغراض العرض، وتختلف حسب الصنف والمنطقة والموسم.</p><p id="count" class="muted mb-4" aria-live="polite"></p><div id="grid" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div></div></section>
+</main>
+<div id="footer"></div>
+<noscript><p style="padding:20px;text-align:center">يتطلب هذا الموقع تفعيل JavaScript.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/components.js"></script>
+<script src="js/interactions.js"></script>
+</body>
+</html>
